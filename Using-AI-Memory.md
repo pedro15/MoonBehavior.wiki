@@ -1,4 +1,4 @@
-Backboard memory allows you to store some information between the graph nodes and The AI agent.
+AI memory allows you to store some information between the graph nodes and The AI agent.
 
 ### Adding Elements to memory 
 
@@ -10,7 +10,7 @@ Modify the content:
 
 -- image here -- 
 
-** Using code: **
+**Using code:**
  
 ```csharp
 using MoonBehavior;
@@ -30,12 +30,12 @@ public class ExampleClass : MonoBehavior
 ### Removing elements
 To removing elements in the inspector it's just clicking on the (-) buttun and it will remove the selected item.
 
-** Using Code: **
-
-using MoonBehavior;
-using UnityEngine;
+**Using Code:**
  
 ```csharp
+using MoonBehavior;
+using UnityEngine;
+
 public class ExampleClass : MonoBehavior 
 {
     public MoonAI ai;
@@ -46,7 +46,7 @@ public class ExampleClass : MonoBehavior
     }
 }
 ```
-**Get value from Backboard**
+**Get value from Memory**
 
 Simple item:
 
@@ -65,9 +65,11 @@ public class ExampleClass : MonoBehavior
 }
 ```
 
-MemoryItem (Allows support of constant values and Diferent types of data (NOTE: it doesn't support array.) as single data 
-type that gets value automatically) 
+MemoryItem:
+Allows support of constant values and Diferent types of data (NOTE: it doesn't support array.) as single data 
+type that gets value automatically.
 
+code:
 ```csharp
 using UnityEngine;
 using MoonBehavior.Memory;
