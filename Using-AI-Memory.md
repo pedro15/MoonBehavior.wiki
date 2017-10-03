@@ -1,5 +1,7 @@
 AI memory allows you to store some information between the graph nodes and The AI agent.
 
+The AI memory stores every element as object type that means that you can store on the memory almost every data type.
+
 ### Adding Elements to memory 
 
 Add element to memory list:
